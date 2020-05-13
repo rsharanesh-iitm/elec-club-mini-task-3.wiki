@@ -73,6 +73,7 @@ Do find out how to get Analog Input using ESP32 and arduino IDE [here.](https://
 ### Microcontroller ESP32:
 The main reason of ESP32 being used here is because of it's bluetooth module, the bluetooth module of ESP32 module supports Serial Communication and so we could use it in a far easier way to transfer the sensor data to the computer.
 The total number of flex sensors used are 12 and each flex sensors need an analog pin and the MPU-9250 sensor needs 2 anlog pins, so a total of 14 ADC pins are required here. Fortuantely ESP32 has around 15 ADC pins and so I think there won't problems with regards to the pins and a need for Mux'es won't occur here.
+![Esp32_pinout](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/05/adc-pins-esp32-f.jpg?w=840&ssl=1)
 
 ## References:
 1. https://www.youtube.com/watch?v=sGjVTMpYa7o - For the MPU-9250 based implementation of the orientation of the base of the hexapod on the simulation environment.
